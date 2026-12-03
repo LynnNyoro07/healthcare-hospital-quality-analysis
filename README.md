@@ -113,7 +113,7 @@ and may differ from newer CMS releases.
 
 ## Project Files
 
-- [Download Excel Workbook](Analysis/Hospital_Ratings_Analysis.xlsx)
+- [Download Excel Workbook](Analysis/Hospital_Ratings_Analysis.xlsx?raw=true)
 - [Original CMS Dataset](Data/)
 - [Data Visualizations](Visualizations/)
 - [Executive Summary](reports/Executive_Summary.pdf)
