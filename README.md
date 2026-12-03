@@ -111,6 +111,13 @@ than clinical outcomes or hospital performance.
 The results reflect the downloaded dataset snapshot
 and may differ from newer CMS releases.
 
+## Project Files
+
+- [Excel Analysis Workbook](Analysis/Hospital_Quality_Analysis.xlsx)
+- [Original CMS Dataset](Data/)
+- [Data Visualizations](Visualizations/)
+- [Executive Summary](reports/Executive_Summary.pdf)
+  
 ## Conclusion
 
 This project demonstrates the use of Microsoft Excel
