@@ -74,11 +74,11 @@ across selected states.
 
 ### Hospital Rating Availability
 
-![Rating Availability](visualizations/rating_availability.png)
+![Rating Availability](Visualizations/rating_availability.png)
 
 ### State Comparison
 
-![State Comparison](visualizations/state_comparison.png)
+![State Comparison](Visualizations/state_comparison.png)
 
 ## Key Findings
 
