@@ -127,6 +127,6 @@ visualization, and reporting.
 
 ## Author
 
-Lynn Nyoro
+Lynn Njeri
 
 Aspiring Healthcare Data Analyst
