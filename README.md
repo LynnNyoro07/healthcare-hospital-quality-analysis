@@ -76,7 +76,7 @@ across selected states.
 
 ![Rating Availability](Visualizations/rating_availability.png)
 
-### Hospital Rating Unavailability by State 
+### Hospital Rating Unavailability by Selected State 
 
 ![State Comparison](Visualizations/state_comparison.png)
 
